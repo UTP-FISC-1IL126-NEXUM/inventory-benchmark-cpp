@@ -1,0 +1,4 @@
+product_id|sku|name|unit_price|quantity
+1|SKU-101|Laptop_Lenovo|750.00|8
+2|SKU-102|Audifonos|37.99|60
+4|SKU-104|Camara_Web|35.00|25
